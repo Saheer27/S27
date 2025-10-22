@@ -35,7 +35,7 @@ const About = ({ aboutSection, colorTheme }) => {
               </p>
 
               <p>
-                With 1.2 years of hands-on experience at Vandalay Business
+                With 2+ years of hands-on experience at Vandalay Business
                 Solutions Private Limited Company, I’ve honed my skills and
                 gained valuable insights into the world of technology and
                 innovation. My journey has been driven by a commitment to

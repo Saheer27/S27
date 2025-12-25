@@ -56,23 +56,12 @@
                 transition: transform 0.3s ease-in-out;
                 box-shadow: var(--black-color) 0px 2px 4px 0px, var(--black-color) 0px 2px 16px 0px;
 
-                &.dark {
-                    background: linear-gradient(270deg, var(--black-color), #07031b, #005454);
 
-                    .Timeline-circle {
-                        img {
-                            filter: invert(100%);
-                        }
-                    }
-                }
+                background: linear-gradient(270deg, var(--black-color), #07031b, #005454);
 
-                &.light {
-                    background: linear-gradient(270deg, #fbc2eb, #fefcbf);
-
-                    .Timeline-circle {
-                        img {
-                            filter: invert(0%);
-                        }
+                .Timeline-circle {
+                    img {
+                        filter: invert(100%);
                     }
                 }
             }

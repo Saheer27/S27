@@ -18,7 +18,7 @@ import SentimentSatisfiedAltIcon from "@mui/icons-material/SentimentSatisfiedAlt
 import SentimentVerySatisfiedIcon from "@mui/icons-material/SentimentVerySatisfied";
 import InputButton from "../../../UI/InputButton";
 
-const ChatBot = ({ setQuestAnswers, colorTheme }) => {
+const ChatBot = ({ setQuestAnswers }) => {
   const [isVisible, setIsVisible] = useState(false);
   const [chatBotVisible, setChatBotVisible] = useState("hide");
   const [textBoxVisible, setTextBoxVisible] = useState(true);
@@ -260,7 +260,7 @@ const ChatBot = ({ setQuestAnswers, colorTheme }) => {
     <>
       {isVisible && (
         <>
-          <div className={`chat-bot-btn ${colorTheme}`} onClick={handleClick}>
+          <div className="chat-bot-btn" onClick={handleClick}>
             <img src={ChatbotIcon} alt="chat-bot-icon" />
           </div>
         </>
@@ -272,7 +272,7 @@ const ChatBot = ({ setQuestAnswers, colorTheme }) => {
       >
         <div className="row">
           <div className="col">
-            <div className={`chat-heading pt-2 ${colorTheme}`}>
+            <div className="chat-heading pt-2">
               <h5 className="text-center m-2">QA section, Let's chat </h5>
               <img
                 src={CloseIcon}
@@ -314,7 +314,7 @@ const ChatBot = ({ setQuestAnswers, colorTheme }) => {
           </div>
           {textBoxVisible && (
             <>
-              <div className={`typing-area ${colorTheme}`}>
+              <div className="typing-area">
                 <InputButton
                   className="textBox"
                   type="text"

@@ -2,7 +2,7 @@ import React from "react";
 import AboutBlkBG from "../../../../Assets/Modules/img/AboutBG.png";
 import about_me from "../../../../Assets/Modules/img/about_me.png";
 
-const About = ({ aboutSection, colorTheme }) => {
+const About = ({ aboutSection }) => {
   return (
     <>
       <div className="about">
@@ -22,7 +22,7 @@ const About = ({ aboutSection, colorTheme }) => {
           </div>
           <div className="row" ref={aboutSection}>
             <div className="about-content">
-              <h3 className={`heading ${colorTheme} pb-2`}>
+              <h3 className="heading pb-2">
                 About Me &nbsp;
                 <img src={about_me} alt="about-me-icon" />
               </h3>

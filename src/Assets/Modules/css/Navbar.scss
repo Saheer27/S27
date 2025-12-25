@@ -16,72 +16,9 @@
                 height: auto;
                 animation: roll-rotate 1.2s ease-out forwards 0.5s;
                 transition: transform 0.3s ease;
+                filter: invert(0%);
             }
 
-            &.dark {
-                img {
-                    filter: invert(0%);
-                }
-            }
-
-            &.light {
-                img {
-                    filter: invert(100%);
-                }
-            }
-        }
-
-        .dropdown-color-theme {
-            animation: roll-rotate 1.2s ease-out forwards 0.5s;
-            transition: transform 0.3s ease;
-
-            .color-theme-icon {
-                width: 30px;
-                height: auto;
-                cursor: pointer;
-                transition: all 0.3s ease;
-            }
-
-            .dropdown-menu {
-                display: none;
-                position: absolute;
-                min-width: 160px;
-                z-index: 3;
-                list-style: none;
-                padding: 0;
-                margin: 0;
-            }
-
-            .dropdown-menu li:first-child:hover {
-                border-top-left-radius: 7px;
-                border-top-right-radius: 7px;
-                background: var(--dynamic);
-                transition: transform 0.3s ease, opacity 0.3s ease;
-            }
-
-            .dropdown-menu li:last-child:hover {
-                border-bottom-left-radius: 7px;
-                border-bottom-right-radius: 7px;
-                background: var(--dynamic);
-                transition: transform 0.3s ease, opacity 0.3s ease;
-            }
-
-            .dropdown-menu li a {
-                padding: 10px;
-                display: block;
-                text-decoration: none;
-                color: #F6FFDE;
-                border-radius: 10px;
-                cursor: pointer;
-            }
-        }
-
-        .dropdown-color-theme:hover .dropdown-menu {
-            display: block;
-            background-color: var(--black-color);
-            animation: fade-in-down 0.8s ease-out forwards;
-            opacity: 0;
-            transition: transform 0.3s ease, opacity 0.3s ease;
         }
 
         .text {
@@ -89,8 +26,8 @@
             color: var(--secondary);
             font-family: "Times New Roman", Times, serif;
             font-weight: 600;
-            animation: roll-rotate 1.2s ease-out forwards 0.5s;
-            transition: transform 0.3s ease;
+            animation: fade-in-down 1.2s ease-in-out forwards 0.5s;
+            transition: transform 0.3s ease, opacity 0.3s ease;
         }
 
         .col {
@@ -119,8 +56,8 @@
             color: var(--secondary);
             font-weight: 700;
             box-shadow: var(--black-color) 0px 2px 4px 0px, var(--black-color) 0px 2px 16px 0px;
-            animation: roll-rotate 1.2s ease-out forwards 0.5s;
-            transition: transform 0.3s ease;
+            animation: fade-in-down 1.2s ease-in-out forwards 0.5s;
+            transition: transform 0.3s ease, opacity 0.3s ease;
         }
     }
 }
@@ -143,19 +80,11 @@
             height: auto;
             animation: slide-in-up 1.2s ease-in-out forwards 0.5s;
             transition: transform 0.3s ease;
+            filter: invert(0%);
+
         }
 
-        &.dark {
-            img {
-                filter: invert(0%);
-            }
-        }
 
-        &.light {
-            img {
-                filter: invert(100%);
-            }
-        }
 
     }
 
@@ -181,7 +110,7 @@
         letter-spacing: 5px;
         animation: fade-in-up 1.2s ease-out forwards 0.5s;
         transition: transform 0.3s ease;
-        font-family: "Sour Gummy", sans-serif;        
+        font-family: "Sour Gummy", sans-serif;
     }
 
     .navButtonsPopUp {
@@ -216,20 +145,10 @@
 
     .container {
         .circleDot {
-            &.dark {
-                img {
-                    display: block;
-                    filter: invert(100%);
-                    cursor: pointer;
-                }
-            }
-
-            &.light {
-                img {
-                    display: block;
-                    filter: invert(0%);
-                    cursor: pointer;
-                }
+            img {
+                display: block !important;
+                filter: invert(100%);
+                cursor: pointer;
             }
         }
     }

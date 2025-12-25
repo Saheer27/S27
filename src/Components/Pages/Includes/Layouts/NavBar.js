@@ -10,27 +10,11 @@ const NavBar = ({
   skillSection,
   experienceSection,
   myInfoSection,
-  setColorTheme,
-  colorTheme,
 }) => {
   const [navModalShow, setNavModalShow] = useState(false);
 
   const handleNavModal = () => {
     setNavModalShow(!navModalShow);
-  };
-
-  const handleColorThemeDark = (e) => {
-    setColorTheme("dark");
-    document.documentElement.style.setProperty("--primary", "#07031b");
-    document.documentElement.style.setProperty("--secondary", "#F6FFDE");
-    document.documentElement.style.setProperty("--dynamic", "#61F4DE");
-  };
-
-  const handleColorThemeLight = (e) => {
-    setColorTheme("light");
-    document.documentElement.style.setProperty("--primary", "#FFFAF0");
-    document.documentElement.style.setProperty("--secondary", "#36464e");
-    document.documentElement.style.setProperty("--dynamic", "#ff0000");
   };
 
   const HandleScrollRef = (ref) => {
@@ -53,28 +37,14 @@ const NavBar = ({
         <div className="container">
           <div className="row">
             <div className="col">
-              <div className={`S27-logo ${colorTheme}`}>
+              <div className={`S27-logo`}>
                 <img src={S27} alt="logo" />
               </div>
               <div className="text">
                 <span>S27</span>
               </div>
-              <div className="dropdown-color-theme">
-                <img
-                  src={ColorThemeIcon}
-                  className="color-theme-icon"
-                  alt="logo"
-                />
-                <ul className="dropdown-menu">
-                  <li>
-                    <a onClick={handleColorThemeDark}>Dark Mode </a>
-                  </li>
-                  <li>
-                    <a onClick={handleColorThemeLight}>Light Mode</a>
-                  </li>
-                </ul>
-              </div>
-              <div className={`circleDot ${colorTheme}`}>
+
+              <div className="circleDot">
                 <img src={showMore} onClick={handleNavModal} alt="show-more" />
               </div>
               <InputButton
@@ -110,7 +80,7 @@ const NavBar = ({
         <div className="modalContent">
           <div className="row">
             <div className="col">
-              <div className={`S27-logoMob ${colorTheme}`}>
+              <div className="S27-logoMob">
                 <img src={S27} alt="logo" />
               </div>
             </div>

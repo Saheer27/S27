@@ -10,18 +10,18 @@ import mysql_logo from "../../../../Assets/Modules/img/mysql_logo.png";
 import git_logo from "../../../../Assets/Modules/img/git_logo.png";
 import skills from "../../../../Assets/Modules/img/skills.png";
 
-const Skills = ({ skillSection, colorTheme }) => {
+const Skills = ({ skillSection }) => {
   return (
     <>
       <div className="skills" ref={skillSection}>
         <div className="container">
-          <h3 className={`heading ${colorTheme}`}>
+          <h3 className="heading">
             Skills &nbsp;
             <img src={skills} alt="skills" />
           </h3>
           <div className="row">
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={html_logo} alt="html_logo" />
@@ -33,7 +33,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={css_logo} alt="css_logo" />
@@ -45,7 +45,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={js_logo} alt="js_logo" />
@@ -57,7 +57,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={react_logo} alt="react_logo" />
@@ -69,7 +69,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={bootstrap_logo} alt="bootstrap_logo" />
@@ -81,7 +81,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={laravel_logo} alt="laravel_logo" />
@@ -93,7 +93,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={php_logo} alt="php_logo" />
@@ -105,7 +105,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={mysql_logo} alt="mysql_logo" />
@@ -117,7 +117,7 @@ const Skills = ({ skillSection, colorTheme }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`skillflexBox ${colorTheme}`}>
+              <div className="skillflexBox">
                 <div className="row">
                   <div className="col">
                     <img src={git_logo} alt="git_logo" />

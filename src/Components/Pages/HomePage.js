@@ -7,14 +7,12 @@ import MyInfo from "./Includes/Slides/MyInfo";
 import Footer from "./Includes/Slides/Footer";
 import ChatBot from "./Includes/Layouts/ChatBot";
 import { useInView } from "react-intersection-observer";
-import Loader from "./Includes/Layouts/Loader";
 
 const HomePage = () => {
   const aboutSection = useRef(null);
   const skillSection = useRef(null);
   const experienceSection = useRef(null);
   const myInfoSection = useRef(null);
-  const [colorTheme, setColorTheme] = useState("dark");
   const [questAnswers, setQuestAnswers] = useState([]);
   const [loader, setLoader] = useState(true);
   const [components, setComponents] = useState(false);
@@ -29,55 +27,31 @@ const HomePage = () => {
     triggerOnce: true,
   });
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setLoader(false);
-      setComponents(true);
-    }, 2500);
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <>
       <div className="S27">
-        <div className={`Bg-Container ${colorTheme}`}>
-          {loader && <Loader />}
-          {components && (
-            <>
-              <NavBar
-                aboutSection={aboutSection}
-                skillSection={skillSection}
-                experienceSection={experienceSection}
-                myInfoSection={myInfoSection}
-                setColorTheme={setColorTheme}
-                colorTheme={colorTheme}
-              />
-              <About
-                aboutSection={aboutSection}
-                colorTheme={colorTheme} />
-              <ChatBot
-                setQuestAnswers={setQuestAnswers}
-                colorTheme={colorTheme}
-              />
-              <Skills 
-                skillSection={skillSection} 
-                colorTheme={colorTheme} />
-              <Experience
-                reff={experienceRef}
-                inView={experienceInView}
-                experienceSection={experienceSection}
-                colorTheme={colorTheme}
-              />
-              <MyInfo
-                reff={myInfoRef}
-                inView={myInfoInView}
-                myInfoSection={myInfoSection}
-                questAnswers={questAnswers}
-                colorTheme={colorTheme}
-              />
-              <Footer />
-            </>
-          )}
+        <div className="Bg-Container">
+          <NavBar
+            aboutSection={aboutSection}
+            skillSection={skillSection}
+            experienceSection={experienceSection}
+            myInfoSection={myInfoSection}
+          />
+          <About aboutSection={aboutSection} />
+          <ChatBot setQuestAnswers={setQuestAnswers} />
+          <Skills skillSection={skillSection} />
+          <Experience
+            reff={experienceRef}
+            inView={experienceInView}
+            experienceSection={experienceSection}
+          />
+          <MyInfo
+            reff={myInfoRef}
+            inView={myInfoInView}
+            myInfoSection={myInfoSection}
+            questAnswers={questAnswers}
+          />
+          <Footer />
         </div>
       </div>
     </>

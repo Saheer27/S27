@@ -1,4 +1,3 @@
-@use './Loader.scss';
 @use './ChatBot.scss';
 @use './Navbar.scss';
 @use './About.scss';
@@ -11,7 +10,6 @@
   --primary: #07031b;
   --secondary: #F6FFDE;
   --dynamic: #61F4DE;
-  --dynamic-bg: linear-gradient(135deg, #fbc2eb, #a6c1ee, #fefcbf);
   --black-color: #000;
 }
 
@@ -32,15 +30,8 @@ html {
 .S27 {
 
   .Bg-Container {
-    &.dark {
-      transition: background 0.3s ease, transform 0.3s ease, color 0.3s ease;
-      background: linear-gradient(331deg, var(--black-color), #07031b, #005454);
-    }
-
-    &.light {
-      transition: background 0.3s ease, transform 0.3s ease, color 0.3s ease;
-      background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #fefcbf);
-    }
+    transition: background 0.3s ease, transform 0.3s ease, color 0.3s ease;
+    background: linear-gradient(331deg, var(--black-color), #07031b, #005454);
   }
 
   .footer {
@@ -69,30 +60,16 @@ html {
     width: 55px;
   }
 
-  &.dark {
-    img {
-      filter: invert(100%);
-    }
+  img {
+    filter: invert(100%);
+
   }
 
-  &.light {
-    img {
-      filter: invert(0%);
-    }
-  }
 }
 
 p {
   line-height: 1.6;
-  font-family: "Sour Gummy", sans-serif;        
-
-  &.dark {
-    color: var(--black-color);
-  }
-
-  &.light {
-    color: var(--black-color);
-  }
+  font-family: "Sour Gummy", sans-serif;
 }
 
 

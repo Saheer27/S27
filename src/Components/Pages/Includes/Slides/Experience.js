@@ -7,12 +7,12 @@ import id_card from "../../../../Assets/Modules/img/id-card.png";
 import trainee from "../../../../Assets/Modules/img/trainee.png";
 import hss from "../../../../Assets/Modules/img/hss.png";
 
-const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
+const Experience = ({ experienceSection, inView, reff }) => {
   return (
     <>
       <div className="experience" ref={experienceSection}>
         <div ref={reff} className="container">
-          <h3 className={`heading ${colorTheme}`}>
+          <h3 className="heading">
             My Journey &nbsp;
             <img src={achieve} alt="achieve" />
           </h3>
@@ -23,9 +23,7 @@ const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
             <div className="row">
               <div className="col">
                 <div
-                  className={`Box Timeline-left-1 ${colorTheme} ${
-                    inView ? "in-view" : ""
-                  }`}
+                  className={`Box Timeline-left-1 ${inView ? "in-view" : ""}`}
                 >
                   <div className="Timeline-circle Timeline-circle-left">
                     <img src={id_card} alt="id_card" />
@@ -42,9 +40,7 @@ const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
 
               <div className="col">
                 <div
-                  className={`Box Timeline-right-2 ${colorTheme} ${
-                    inView ? "in-view" : ""
-                  }`}
+                  className={`Box Timeline-right-2 ${inView ? "in-view" : ""}`}
                 >
                   <div className="Timeline-circle Timeline-circle-right">
                     <img src={trainee} alt="trainee" />
@@ -60,9 +56,7 @@ const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
               </div>
               <div className="col">
                 <div
-                  className={`Box Timeline-left-3 ${colorTheme} ${
-                    inView ? "in-view" : ""
-                  }`}
+                  className={`Box Timeline-left-3 ${inView ? "in-view" : ""}`}
                 >
                   <div className="Timeline-circle Timeline-circle-left">
                     <img src={internship} alt="internship" />
@@ -78,9 +72,7 @@ const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
               </div>
               <div className="col">
                 <div
-                  className={`Box Timeline-right-4 ${colorTheme} ${
-                    inView ? "in-view" : ""
-                  }`}
+                  className={`Box Timeline-right-4 ${inView ? "in-view" : ""}`}
                 >
                   <div className="Timeline-circle Timeline-circle-right">
                     <img src={college} alt="college" />
@@ -96,9 +88,7 @@ const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
               </div>
               <div className="col">
                 <div
-                  className={`Box Timeline-left-5 ${colorTheme} ${
-                    inView ? "in-view" : ""
-                  }`}
+                  className={`Box Timeline-left-5 ${inView ? "in-view" : ""}`}
                 >
                   <div className="Timeline-circle Timeline-circle-left">
                     <img src={hss} alt="hss" />
@@ -114,9 +104,7 @@ const Experience = ({ experienceSection, colorTheme, inView, reff }) => {
               </div>
               <div className="col">
                 <div
-                  className={`Box Timeline-right-6 ${colorTheme} ${
-                    inView ? "in-view" : ""
-                  }`}
+                  className={`Box Timeline-right-6 ${inView ? "in-view" : ""}`}
                 >
                   <div className="Timeline-circle Timeline-circle-right">
                     <img src={school} alt="school" />

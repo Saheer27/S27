@@ -8,7 +8,7 @@ import TextArea from "../../../UI/TextArea";
 import Modal from "react-bootstrap/Modal";
 import Button from "../../../UI/Button";
 
-const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
+const MyInfo = ({ myInfoSection, questAnswers, reff }) => {
   const [feedBackModal, setfeedBackModal] = useState(false);
   const [firstName, setFirstName] = useState("");
 
@@ -92,13 +92,11 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
         <div ref={reff} className="container">
           <div className="row">
             <div className="col">
-              <div
-                className={`my-info ${colorTheme} ${inView ? "in-view" : ""}`}
-              >
+              <div className="my-info">
                 <div className="row">
                   <div className="col">
                     <div className="my-details">
-                      <h4 className={`heading ${colorTheme}`}>
+                      <h4 className="heading">
                         Let's Connect &nbsp;
                         <img src={contact} alt="contact" />
                       </h4>
@@ -175,8 +173,8 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
               </div>
             </div>
             <div className="col">
-              <div className={`contact-me ${inView ? "in-view" : ""}`}>
-                <h4 className={`heading ${colorTheme}`}>
+              <div className="contact-me">
+                <h4 className="heading">
                   Feedbacks / Contact me &nbsp;
                   <img src={contact_mail} alt="contact_mail" />
                 </h4>
@@ -193,7 +191,7 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
                           <InputButton
                             type="text"
                             name="first_name"
-                            className={`form-control ${colorTheme}`}
+                            className="form-control"
                             placeholder="First Name"
                             maxLength="20"
                             minLength="3"
@@ -218,7 +216,7 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
                           <InputButton
                             type="text"
                             name="last_name"
-                            className={`form-control ${colorTheme}`}
+                            className="form-control"
                             placeholder="Last Name"
                             maxLength="20"
                             minLength="3"
@@ -247,7 +245,7 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
                           <InputButton
                             type="tel"
                             name="contact_number"
-                            className={`form-control ${colorTheme}`}
+                            className="form-control"
                             placeholder="Contact Number"
                             maxLength="13"
                             minLength="10"
@@ -277,7 +275,7 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
                           <InputButton
                             type="email"
                             name="user_email"
-                            className={`form-control ${colorTheme}`}
+                            className="form-control"
                             placeholder="Email Address"
                             onChange={(e) =>
                               handleInputChange("user_email", e.target.value)
@@ -302,7 +300,7 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
                           <InputButton
                             type="text"
                             name="company_organization"
-                            className={`form-control ${colorTheme}`}
+                            className="form-control"
                             placeholder="Company Name (optional)"
                             onChange={(e) =>
                               handleInputChange(
@@ -324,7 +322,7 @@ const MyInfo = ({ myInfoSection, colorTheme, questAnswers, inView, reff }) => {
                             name="feedback_message"
                             rows="4"
                             cols="50"
-                            className={`form-control feedBack ${colorTheme}`}
+                            className="form-control feedBack"
                             placeholder="Any Feedback For Me"
                             onChange={(e) =>
                               handleInputChange(

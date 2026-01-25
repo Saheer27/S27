@@ -35,3 +35,37 @@ export const questions = [
     { id:'2', label: "Moderate"},
     { id:'3', label: "Difficult"},
   ];
+
+  export const projects_list = [
+    {
+      id: 1,
+      title: "LOG27 – Money Manager",
+      desc:
+        "A Next.js + TypeScript expense tracking application that helps users record, categorize, and analyze income and expenses with a clean, intuitive interface.",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+      link: "https://log27.vercel.app",
+    },
+    {
+      id: 2,
+      title: "Leafora27 – Mini Resort Booking",
+      desc:
+        "A mini resort booking system with form-based bookings, REST API integration, and MongoDB-backed data storage, deployed on Vercel.",
+      tech: ["Next.js", "Tailwind CSS", "Node.js", "MongoDB"],
+      link: "https://leafora27.vercel.app",
+    },
+    {
+      id: 3,
+      title: "ProjectLips – Static Cosmetics UI",
+      desc: "A pixel-perfect cosmetics landing page built with React, focusing on responsive layout and clean UI structure.",
+      tech: ["React","Tailwind CSS"],
+      link: "https://saheer27.github.io/ProjectLips/",
+    },
+    {
+      id: 4,
+      title: "Hello World – Static Landing Page",
+      desc:
+        "A simple, responsive static landing page built using HTML and CSS with a focus on clean layout and structure.",
+      tech: ["HTML", "CSS"],
+      link: "https://saheer27.github.io/HelloWorldLP/",
+    },
+  ];

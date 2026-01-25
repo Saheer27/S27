@@ -1,0 +1,117 @@
+.projects {
+
+    .container {
+        border-bottom: 1px solid var(--dynamic);
+        padding-bottom: 30px;
+    }
+
+    .col {
+        display: flex;
+        justify-content: center;
+    }
+
+
+    .project-col {
+        display: flex;
+    }
+
+    .project-card-container {
+        display: grid;
+        gap: 24px;
+        padding-top: 20px;
+      
+        /* Mobile */
+        grid-template-columns: 1fr;
+      
+        /* Tablet */
+        @media (min-width: 768px) {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      
+        /* Laptop */
+        @media (min-width: 1024px) {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      
+        /* Big screen / Desktop */
+        @media (min-width: 1280px) {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+      
+    .project-card {
+        background: var(--secondary);
+        border-radius: 18px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        min-height: 240px; // 🔥 equal height
+        width: 100%;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+        &:hover {
+            box-shadow: var(--dynamic) 0px 0px 11px 0px, var(--dynamic) 0px 0px 11px 0px;
+            border: none;
+        }
+    }
+    .project-title {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--primary);
+        margin-bottom: 8px;
+    }
+
+    .project-desc {
+        font-size: 14px;
+        color: #333;
+        line-height: 1.6;
+        margin-bottom: 16px;
+    }
+
+    .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .space {
+        padding: 10px
+    }
+
+    .tech-chip {
+        font-size: 12px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: var(--dynamic);
+        color: var(--black-color);
+        font-weight: 500;
+    }
+
+    .project-link {
+        margin-top: auto;
+        align-self: flex-start;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--primary);
+        text-decoration: none;
+        position: relative;
+
+        &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+            width: 100%;
+        }
+    }
+
+}

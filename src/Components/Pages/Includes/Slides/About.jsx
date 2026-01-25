@@ -12,7 +12,7 @@ const About = ({ aboutSection }) => {
               <img src={AboutBlkBG} className="Profile-img" alt="profile-img" />
             </div>
             <div className="col">
-              <div className="Bio">
+              <div className="Bio" data-aos="fade-down">
                 <h3 className="txtName">
                   <b>MOHAMMED SAHEER C A</b>
                 </h3>
@@ -20,7 +20,13 @@ const About = ({ aboutSection }) => {
               </div>
             </div>
           </div>
-          <div className="row" ref={aboutSection}>
+          <div
+            className="row"
+            ref={aboutSection}
+            data-aos="fade-up"
+            data-aos-delay="100"
+            data-aos-offset="200"
+          >
             <div className="about-content">
               <h3 className="heading pb-2">
                 About Me &nbsp;

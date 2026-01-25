@@ -10,6 +10,7 @@ const NavBar = ({
   skillSection,
   experienceSection,
   myInfoSection,
+  projectSection,
 }) => {
   const [navModalShow, setNavModalShow] = useState(false);
 
@@ -56,6 +57,12 @@ const NavBar = ({
               <InputButton
                 type="button"
                 className="navButtons"
+                value="PROJECTS"
+                onClick={() => HandleScrollRef(projectSection)}
+              />
+              <InputButton
+                type="button"
+                className="navButtons"
                 value="SKILLS"
                 onClick={() => HandleScrollRef(skillSection)}
               />
@@ -92,6 +99,14 @@ const NavBar = ({
                 className="navButtonsPopUp"
                 value="ABOUT"
                 onClick={() => HandleScrollRef(aboutSection)}
+              />
+            </div>
+            <div className="col">
+              <InputButton
+                type="button"
+                className="navButtonsPopUp"
+                value="PROJECTS"
+                onClick={() => HandleScrollRef(projectSection)}
               />
             </div>
             <div className="col">

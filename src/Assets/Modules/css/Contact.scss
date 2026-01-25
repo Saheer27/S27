@@ -1,7 +1,5 @@
 .contact {
-    animation: fade-in-up 1.2s ease-out forwards;
-    opacity: 0;
-    transition: transform 0.3s ease, opacity 0.3s ease;
+
     overflow: hidden;
 
     .container {
@@ -28,7 +26,7 @@
             box-shadow: var(--black-color) 0px 2px 4px 0px, var(--black-color) 0px 2px 16px 0px;
 
 
-            transition: opacity 0.3s ease, box-shadow 0.4s ease-in-out;
+            // transition: opacity 0.3s ease, box-shadow 0.4s ease-in-out;
             background: linear-gradient(331deg, var(--black-color), #07031b, #005454);
 
             .my-details {

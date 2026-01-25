@@ -88,15 +88,20 @@ const MyInfo = ({ myInfoSection, questAnswers, reff }) => {
 
   return (
     <>
-      <div className="contact" ref={myInfoSection}>
+      <div className="contact" ref={myInfoSection} data-aos="fade-up">
         <div ref={reff} className="container">
           <div className="row">
             <div className="col">
-              <div className="my-info">
+              <div
+                className="my-info"
+                data-aos="fade-down"
+                data-aos-delay="100"
+                data-aos-anchor-placement="top-bottom"
+              >
                 <div className="row">
                   <div className="col">
                     <div className="my-details">
-                      <h4 className="heading">
+                      <h4 className="heading" data-aos="zoom-in">
                         Let's Connect &nbsp;
                         <img src={contact} alt="contact" />
                       </h4>
@@ -133,7 +138,11 @@ const MyInfo = ({ myInfoSection, questAnswers, reff }) => {
                       </div>
                       <div className="container">
                         <div className="row">
-                          <div className="row social-icons-row">
+                          <div
+                            className="row social-icons-row"
+                            data-aos="fade-up"
+                            data-aos-delay="100"
+                          >
                             <div className="col-auto">
                               <a
                                 href="https://github.com/Saheer27"
@@ -173,8 +182,12 @@ const MyInfo = ({ myInfoSection, questAnswers, reff }) => {
               </div>
             </div>
             <div className="col">
-              <div className="contact-me">
-                <h4 className="heading">
+              <div
+                className="contact-me"
+                data-aos="fade-left"
+                data-aos-delay="200"
+              >
+                <h4 className="heading" data-aos="zoom-in">
                   Feedbacks / Contact me &nbsp;
                   <img src={contact_mail} alt="contact_mail" />
                 </h4>
@@ -381,6 +394,7 @@ const MyInfo = ({ myInfoSection, questAnswers, reff }) => {
         backdrop="static"
         show={feedBackModal}
         onHide={handleClose}
+        data-aos="zoom-in"
       >
         <Modal.Body className="m-4">
           Hi {UserName ? UserName : "there"},<br />

@@ -195,13 +195,13 @@ const ChatBot = ({ setQuestAnswers }) => {
   }, [currentQuestionIndex]);
 
   const handleRatingNames = (num) => {
-    const matchingOption = rating_labels.find((option) => option.id == num);
+    const matchingOption = rating_labels.find((option) => option.id === num);
     const labelName = matchingOption ? matchingOption.label : "No rating found";
     handSendMessage(labelName);
   };
 
   const handleEmojiNames = (num) => {
-    const matchingOption = emoji_labels.find((option) => option.id == num);
+    const matchingOption = emoji_labels.find((option) => option.id === num);
     const labelName = matchingOption ? matchingOption.label : "No rating found";
     handSendMessage(labelName);
   };

@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import S27 from "../../../../Assets/Modules/img/S27.png";
 import showMore from "../../../../Assets/Modules/img/show_more.png";
-import ColorThemeIcon from "../../../../Assets/Modules/img/rgb.png";
 import InputButton from "../../../UI/InputButton";
 import Button from "../../../UI/Button";
 

@@ -18,8 +18,6 @@ const HomePage = () => {
   const myInfoSection = useRef(null);
   const projectSection = useRef(null);
   const [questAnswers, setQuestAnswers] = useState([]);
-  const [loader, setLoader] = useState(true);
-  const [components, setComponents] = useState(false);
 
   const { ref: experienceRef, inView: experienceInView } = useInView({
     threshold: 0.3,
